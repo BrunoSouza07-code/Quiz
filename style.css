@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*o asterisco ele padroniza a pagina toda, pode utiliza-lo pra ter um controle mais facil do que pode ser estilizado*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*box-sizing: content-box(padrão do navegador)vai alterar apenas o conteudo,ja o box-sizing: boder-box definir a altura e largura dos elementos vc a margin é a marge e padding é o paragrafo*/
+body{
+    background-color: #f4f0ea; /*para alterar o fundo da página*/
+    color:#111110;/*para alterar a cor das letras*/
+    font-family: "Kanit", sans-serif;
+    font-weight: 300;/*deixa em negrito, itálico...*/
+}
+header{
+    padding: 2rem;/*rem é uma unidade de medida relativa, se adapta na web, celular, tablet*/
+    background-color: #4885db;/*alterando o fundo apenas do cabeçalho*/
+    text-align: center;/*deixa tudo centralizado*/
+}
+/*como o main tem varias section, vamos alterar de forma padrão todas de uma vez*/
+main{
+    padding: 2rem;
+    display: flex; /*quando se coloca display-flex, ele alinha todos os elementos filhos do seletor, no caso de forma horizontal*/
+    flex-direction: column;/*saindo da horizontal pra vertical*/
+    gap: 1.5rem; /*espaçamento entre as section, que está dentro do nosso seletor main*/
+
+}
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+/*caso eu queira mudar os sub-títulos
+h2{
+    color: #331f19;
+    font-siza: 1.2rem;
+}*/
+/*mudando o input*/
+input[type="radio"],input[type="checkbox"]{ /*quando colocamos em colchete estamos selecionando algo bem especifico, e como o checkbox vai ter a mesma cor, colocamos uma virgula e incluimos o checkbox*/
+    accent-color: #76a9f1;
+}
+input[type= "text"], input[type=password], input[type=date], input[type=email]{
+    width: 100%;/*comprimento da caixa*/
+    padding: 0.6rem;/* largura da caixa*/
+    border: 2px solid #08090a;
+    outline: none;
+    border-radius: 10px; /*deixa a borda mais arredondada*/
+    background-color: transparent; /*Fundo da caixa transparente*/
+}
+
+input[placeholder]{
+    color: #08090a;
+}
+
+select{
+    cursor: pointer;
+    background-color: #e9eff8;
+    color: #08090a;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+/*estilizar imagem*/
+img{
+    width: 10rem;
+    border-radius: 10px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+th{
+    background-color: #76a9f1;
+    color: #08090a;
+    padding: 1rem;
+}
+td{
+    color: #08090a;
+    padding: 1rem;
+    text-align: center;
+}
+tfoot td{
+    background-color: aqua;
+}
+details{
+    background-color: #76a9f1;
+    border-radius: 10px;
+    padding: 1rem;
+}
+summary{
+    color: #08090a;
+    margin: 0.5rem;
+    cursor: pointer;
+}
+ol{
+    margin-left: 1rem;
+}
+ol li{
+    padding: 0.2rem;
+}
+fieldset{
+    border: 2px solid #08090a;
+    border-radius: 10px;
+    padding: 1rem;
+}
+legend{
+    color: #08090a;
+    padding: 0 0.5rem;/*quando a gente quer vertical e horizontal, colocamos primeiro o vertical e depois o horizontal*/
+}
+textarea{
+    outline: none;
+    border: 2px solid #08090a;
+    border-radius: 10px;
+    background-color: transparent;
+}
+button{
+    background-color: transparent;
+    border: 2px solid #08090a;
+    padding: 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+}
+footer{
+    background-color: #76a9f1;
+    padding: 2rem;
+    text-align: center;
+}
+.paragrafo-footer{
+    color: #08090a;
+}
+footer a{
+    text-decoration: none;
+    color: #000102;
+}
